@@ -1,28 +1,58 @@
-# Archimedes Cone
+# Football Club Manager
 
-A C++ program that models Archimedes' cone: a cone, a sphere and a cylinder with the same radius and a height equal to twice the radius. The program calculates the volume of each shape and proves that the ratio between the volumes is 1 : 2 : 3.
+## Project Description
+Football Club Manager is a simple C++ project designed to manage football club players. The program allows users to add players, display player information, and search for a specific player.
 
-## Project Goals
-- Apply object-oriented programming concepts through a simple geometric example
-- Calculate the volume of a cone, a sphere and a cylinder
-- Prove Archimedes' ratio numerically for any radius entered by the user
+## Project Objectives
+- Manage football club player records.
+- Demonstrate Object-Oriented Programming concepts.
+- Provide a simple and user-friendly console interface.
+- Practice C++ programming skills.
 
 ## OOP Concepts Applied
-- **Classes and Objects:** four classes: `shape`, `cone`, `sphere` and `cylinder`. In `main`, one object is created from each shape.
-- **Encapsulation and Access Specifiers:** the radius and name are `protected` so only child classes can use them, the height is `private` inside the cone and cylinder, and the functions are `public`.
-- **Constructors and Destructors:** the constructor prints a message when a shape is created, and the destructor prints a message when it is deleted.
-- **Inheritance:** `cone`, `sphere` and `cylinder` inherit from `shape`.
-- **Polymorphism:** `volume()` is a `virtual` function in `shape`. Each shape overrides it with its own formula, and it is called for all shapes in the same way through an array of `shape` pointers.
-- **Function Overloading:** the cone has two constructors: one takes only the radius (the height is calculated automatically), and the other takes the radius and the height.
 
-## Compile and Run
+### Classes and Objects
+- person
+- player
+- coach
+- footballclub
 
-    g++ main.cpp -o archimedes
-    ./archimedes
+### Encapsulation
+Data members such as name, age, position, and goals are stored inside classes using access modifiers.
 
-On Windows, run it with: `archimedes.exe`
+### Constructors and Destructors
+Constructors are used to initialize objects.
+Destructors are used to destroy objects when they are no longer needed.
 
-## How to Use
-1. Run the program
-2. Enter the radius
-3. The program displays the volume of each shape, then the ratio 1 : 2 : 3
+### Inheritance
+player and coach classes inherit from the person class.
+
+### Polymorphism
+The display() function is declared virtual in the base class and overridden in derived classes.
+
+### Function Overloading
+The addgoal() function is overloaded:
+- addgoal()
+- addgoal(int num)
+
+### Access Modifiers
+- private
+- protected
+- public
+
+## Features
+- Add new players.
+- Display all players.
+- Search for a player by name.
+- Store player information using vectors.
+
+## How to Compile
+
+g++ main.cpp -o footballclub
+
+## How to Run
+
+./footballclub
+
+## Author
+Ahmed Wameed Hikmat
